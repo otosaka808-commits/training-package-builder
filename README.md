@@ -1,6 +1,6 @@
 # Training Package Builder · مساعد إعداد الحقائب التدريبية
 
-[**Download v1.0.0 · تحميل المهارة**](https://github.com/otosaka808-commits/training-package-builder/releases/download/v1.0.0/training-package-builder-1.0.0.zip)
+[**Download v1.0.0 · تحميل المهارة**](https://raw.githubusercontent.com/otosaka808-commits/training-package-builder/main/dist/training-package-builder-1.0.0.zip)
 
 ## الاستخدام في Codex
 
