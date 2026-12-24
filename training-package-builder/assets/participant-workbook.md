@@ -33,3 +33,5 @@ Name the task sheet, materials, time, steps and what each person submits. Offer 
 أرفق عيّنة واحدة من عملك بعد حذف أي بيانات شخصية أو سرية. كيف استخدمتها؟ ما الذي تغيّر؟ ما الذي أعاق التطبيق؟
 
 Share one work sample with personal and confidential details removed. How did you use it? What changed? What got in the way?
+
+**قرار التحسين | Revision decision** — Before the final try, compare one incorrect attempt with the model, explain the effect of the error and justify one fix. Provide accessible writing space and an equivalent private response option.

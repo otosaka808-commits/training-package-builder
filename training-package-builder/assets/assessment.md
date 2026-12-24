@@ -20,3 +20,5 @@ Keep this copy, the key and scoring notes out of all learner materials.
 - **إعادة التقييم | Reassessment** — Supply an equivalent new task under comparable conditions with a separate key. Record the original and new attempts separately.
 
 **تقييم التدريب | Course evaluation** — Ask one usefulness question. Compare equivalent knowledge or performance tasks where suitable. Keep reactions, recall, individual performance and later workplace evidence separate.
+
+**تفاعل قصير | Quick interaction** — Give the purpose, item stems, options, instructions, time, scoring, feedback and offline equivalent. Place the correct responses and rationale only in the trainer copy. Use a verified import format or give plain copy-ready items. Keep diagnostic, reaction and performance evidence separate.

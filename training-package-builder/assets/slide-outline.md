@@ -10,3 +10,5 @@ Repeat the following block per slide. Write the actual on-screen copy. Keep note
 - **ملاحظات المدرب | Facilitator notes** — Script a brief prompt, expected response, common difficulty and cue to move into practice. Keep graded solutions out of shared slides.
 
 For Arabic, lead with Arabic text, right-align, and put long URLs or code on separate lines. Check contrast and reading order. If exported, reopen and check the actual slides for shaping, digits, clipping and overflow.
+
+- **الغرض والتفاعل | Purpose and interaction** — Say which decision changes, what learners do or answer, how long they have inside the named block and how the facilitator responds. Caption each demonstration step and supply an equivalent spoken description. Keep solutions out of projected material.

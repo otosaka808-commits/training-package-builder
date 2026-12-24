@@ -5,11 +5,15 @@ Use only for this selected workshop. Grade the **individual participant** here. 
 
 ### Brief and evidence
 
-Use Arabic for the demonstration. Adult trainers have 180 minutes including a break, with no advance work. Treat 70% beginners in both skills as a fictional stress test. Model one whole example, give a prompt frame, offer mixed pairs with rotating control, then remove peer help. Experienced participants can test a second constraint against the same standard.
+Use Arabic for the demonstration unless another language is requested. Adult trainers have 180 minutes including a break, with no advance work. Use 12 mixed-experience adults as a fictional demonstration scenario when needed. The former 70% beginner assumption is an optional stress test only. Diagnose both design and tool use individually. Model one whole example, give a prompt frame, offer mixed pairs with rotating control, then remove peer help. Experienced participants can test a second constraint against the same standard.
 
 By the end each trainer independently uses AI to draft, check and revise a measurable objective, a matching activity and an assessment with success criteria for one short session. For the demonstration use a 30-minute product unless the trainer specifies otherwise. Label this separately from the 180-minute workshop in the brief. The workshop teaches how to design the session. It does not deliver the session. Keep a learner's own subject or offer a fictional job.
 
 Collect an individual component recall and function check, the exact sanitized prompt and observed tool use, original output, critique and revised mini-package, then the independent verification sheet. Observe a live individual run or verify the person's own session with a private demonstration. Keep scores for the five areas below. Do not add points for participation, a quiz or a team product. If the tool is unavailable, provide a printed prompt and output for critique. Mark live use unverified and the corresponding evidence pending until demonstrated.
+
+### Teaching sequence
+
+Use [technology training](technology-training.md) for the access check, ten-part prompt revision and offline route. Teach the difference between a single request and reusable instructions with resources. Demonstrate access to Training Package Builder in the approved host. Model Guide, Builder, Reviewer and Improve on one fictional job. Switch modes explicitly while keeping the brief. Show a weak and an improved request, let pairs rewrite, then require a fresh independent run. Include a low-stakes keyed interaction, a private source check and captioned visuals. Save the first draft, critique and revision separately, export or copy to Markdown and reopen. Keep the answer key off screen. Check [capacity](feasibility-checks.md) before promising that every demonstration fits.
 
 ### Canonical participant card · بطاقة أداء المشارك
 
@@ -63,9 +67,16 @@ Use this exercise if no card is supplied. Localize faithfully. Give participants
 
 **Assessor only.** Section 1 specifies text instead of audio. Section 2 requires one peer instead of three. Accept an equivalent paraphrase with the correct support. Keep these notes out of the participant copy.
 
-### Decide in this order
+### V2 decision order · قرار تقييم المشارك
 
-1. Check five numeric area marks in order, each finite and within 0–20. Reject invalid entries, including negatives, and submarks outside their allocations or inconsistent sums. Never clip. If evidence or a required submission is missing, report pending with the missing item and no final decision. For arithmetic questions with supplied totals evaluate conditionally on complete evidence.
-2. Sum once, without rounding up. **Pass only when total ≥ 80/100 and verification = 20/20.** Report both values. A high total cannot compensate for verification.
-3. If verification is below 20, require targeted practice and a new equivalent two-error check. Identify the failed claim, correction or support from the evidence. With area totals alone request the submarks to diagnose it. If the total is also below 80, address the other shortfalls as well.
-4. With full verification but a total below 80, target weak areas and reassess them. Preserve the original record. Log attempt, observed evidence, submarks, totals, decision, feedback and next check separately for each attempt.
+Use this proposed V2 policy only for the selected workshop. Label a trainer-approved variant and its date. Preserve earlier attempts under their original policy.
+
+1. **Invalid Assessment Data · بيانات تقييم غير صالحة** — reject anything other than five ordered marks, explicit missing values allowed. Reject text masquerading as numbers, booleans, nonfinite numbers, negatives, values over 20, submarks outside their allowed anchors and inconsistent sums. An explicit zero for a known unsubmitted item is invalid. Never infer absence from a valid observed zero. Validate all supplied entries before considering missing evidence.
+2. **Pending Evidence · أدلة معلّقة** — for a missing mark, required artifact, observation or submission, name every gap and withhold the final total and decision. Never impute zero. For hypothetical score vectors assume complete evidence unless stated otherwise and label the result conditional. For actual assessments require evidence.
+3. For complete valid evidence calculate the exact sum without rounding. Record **every** failed condition, including the affected category and actual score.
+   - Total must be at least 80/100.
+   - Each of components, AI use, activity and assessment must independently reach at least 12/20.
+   - Verification must equal 20/20.
+4. If verification fails, return **Mandatory Reassessment Required · إعادة تقييم إلزامية** regardless of other failures. Diagnose each missing identification, correction or source using submarks, asking for detail if needed. Assign focused practice and a fresh equivalent two-error task. Also address every other shortfall.
+5. If verification is complete but the sum or any floor fails, return **Needs Improvement · يحتاج إلى تحسين** and target the relevant weak areas with practice and a comparable independent retry. Otherwise return **Passed · اجتاز**.
+6. Keep original, feedback, evidence, rubric version and reassessment as separate dated records. Do not silently combine best marks. A new attempt needs a complete evidence basis, explicitly identifying any authorized carryover.

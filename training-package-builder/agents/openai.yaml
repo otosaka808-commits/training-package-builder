@@ -1,4 +1,4 @@
 interface:
   display_name: "Training Package Builder"
-  short_description: "Build and review training • مساعد إعداد الحقائب التدريبية"
-  default_prompt: "Use $training-package-builder to design a practical workshop for adult learners."
+  short_description: "Guide, build, review and improve • إعداد الحقائب التدريبية"
+  default_prompt: "Use $training-package-builder to design or improve an adult workshop around a task each participant must perform independently."

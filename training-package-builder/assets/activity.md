@@ -17,3 +17,5 @@ Address the learner directly. Supply the case, materials and instructions with t
 ## للمدرب فقط | Facilitator only
 
 Keep this block off the learner sheet. Specify the setup, time warning, a likely difficulty and a coaching hint. Ask what happened, why it mattered and how the next attempt will differ. Describe the fresh individual check, what to record and how to support a retry.
+
+**اختيار مستوى الدعم | Support choice** — Offer a fading model, an independent scenario and an additional constraint. Keep the core test equivalent. Record the evidence that prompts a change of route.

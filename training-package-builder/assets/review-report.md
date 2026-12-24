@@ -18,3 +18,5 @@ Repeat per finding. For scored reviews, document each rated dimension even if it
 ## القرار والمتابعة | Decision and follow-up
 
 Summarize readiness against the applicable rules, noting any blocker. Mark partial reviews provisional and withhold a definitive total where essential evidence is missing. Order fixes by impact, name the evidence needed to reassess and state what remains unverified. Leave the original untouched unless editing was requested.
+
+For every finding record one of Critical, High, Medium or Low, the exact evidence, a replacement example and a repeatable clearing test. Use the [review scale](../references/review.md) for applicable full reviews. Separate confirmed failures from risks needing verification. Show the exact weighted contribution beside each rating and any blocker beside the readiness decision.

@@ -23,3 +23,5 @@ Repeat this block for each segment in sequence. Show explicit break and transiti
 Record satisfaction, knowledge and observed performance separately. Note where learners stalled, one adjustment to test, and how to reassess. Prepare the day-30 transfer prompt in the workbook. Mark unsent follow-up and unobserved results accordingly.
 
 Close with sources and locators, assumptions, checks still needed, and a short audit of timing, alignment, access and privacy.
+
+Use the [capacity check](../references/feasibility-checks.md) to record the categorized clock ledger, idle or concurrent tasks, observation rotation and recovery reserve. Link the [delivery checklist](implementation-checklist.md). Name the optional material to drop if a delay consumes the reserve.
